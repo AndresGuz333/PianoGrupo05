@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">PIANOGRUPO#5</string>
+    <string name="acerca_de_mi_piano">Acerca de mi piano</string>
+    <string name="foto_de_andr_s">Foto de Andrés</string>
+    <string name="andr_s_benjam_n_guzm_n_p_rez">Andrés Benjamín Guzmán Pérez</string>
+    <string name="desarrollador_del_proyecto_pianogrupo_5">Desarrollador del proyecto PianoGrupo#5</string>
+    <string name="universidad_catolica_de_el_salvador">UNIVERSIDAD CATOLICA DE EL SALVADOR</string>
+    <string name="do_">DO</string>
+    <string name="re">RE</string>
+    <string name="mi">MI</string>
+    <string name="fa">FA</string>
+    <string name="sol">SOL</string>
+    <string name="la">LA</string>
+    <string name="si">SI</string>
+    <string name="acerca_de">Acerca de...</string>
+    <string name="cambiar_tipo_de_piano">Cambiar tipo de piano</string>
+    <string name="salir">Salir</string>
+    <string name="flauta">Flauta</string>
+    <string name="guitarra">Guitarra</string>
+    <string name="piano">Piano</string>
+    <string name="saxof_n">Saxofón</string>
+    <string name="tambor">Tambor</string>
+    <string name="trompeta">Trompeta</string>
+    <string name="viol_n">Violín</string>
+    <string name="cabra">Cabra</string>
+    <string name="cotorra">Cotorra</string>
+    <string name="elefante">Elefante</string>
+    <string name="gato">Gato</string>
+    <string name="le_n">León</string>
+    <string name="pavo">Pavo</string>
+    <string name="perro">Perro</string>
+</resources>

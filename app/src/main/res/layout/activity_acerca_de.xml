@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#F3E2FF"
+    android:padding="24dp">
+
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/acerca_de_mi_piano"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#212121"
+        android:layout_marginBottom="24dp"
+        android:fontFamily="sans-serif-medium" />
+
+    <!-- Imagen del integrante -->
+    <ImageView
+        android:id="@+id/imgAndres"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/andres"
+        android:scaleType="centerCrop"
+        android:background="@drawable/rounded_frame"
+        android:contentDescription="@string/foto_de_andr_s"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Nombre -->
+    <TextView
+        android:id="@+id/tvNombre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/andr_s_benjam_n_guzm_n_p_rez"
+        android:textSize="22sp"
+        android:textColor="#424242"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-light"/>
+
+    <!-- Rol o descripción -->
+    <TextView
+        android:id="@+id/tvDescripcion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="sans-serif"
+        android:text="@string/desarrollador_del_proyecto_pianogrupo_5"
+        android:textColor="#616161"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/tvDescripcion2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="sans-serif"
+        android:text="@string/universidad_catolica_de_el_salvador"
+        android:textColor="#616161"
+        android:textSize="16sp" />
+
+</LinearLayout>

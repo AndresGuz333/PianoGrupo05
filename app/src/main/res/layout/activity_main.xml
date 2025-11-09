@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="#000000"
+    android:gravity="center"
+    android:paddingTop="0dp"
+    tools:context=".MainActivity">
+
+    <!-- 🎹 DO -->
+    <Button
+        android:id="@+id/btnDo"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/tecla_blanca"
+        android:text="@string/do_"
+        android:textSize="26sp"
+        android:fontFamily="sans-serif-medium"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        tools:ignore="ButtonStyle" />
+
+    <!-- 🎹 RE -->
+    <Button
+        android:id="@+id/btnRe"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/tecla_blanca"
+        android:text="@string/re"
+        android:textSize="26sp"
+        android:fontFamily="sans-serif-medium"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        tools:ignore="ButtonStyle" />
+
+    <!-- 🎹 MI -->
+    <Button
+        android:id="@+id/btnMi"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/tecla_blanca"
+        android:text="@string/mi"
+        android:textSize="26sp"
+        android:fontFamily="sans-serif-medium"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        tools:ignore="ButtonStyle" />
+
+    <!-- 🎹 FA -->
+    <Button
+        android:id="@+id/btnFa"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/tecla_blanca"
+        android:text="@string/fa"
+        android:textSize="26sp"
+        android:fontFamily="sans-serif-medium"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        tools:ignore="ButtonStyle" />
+
+    <!-- 🎹 SOL -->
+    <Button
+        android:id="@+id/btnSol"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/tecla_blanca"
+        android:text="@string/sol"
+        android:textSize="26sp"
+        android:fontFamily="sans-serif-medium"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        tools:ignore="ButtonStyle" />
+
+    <!-- 🎹 LA -->
+    <Button
+        android:id="@+id/btnLa"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/tecla_blanca"
+        android:text="@string/la"
+        android:textSize="26sp"
+        android:fontFamily="sans-serif-medium"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        tools:ignore="ButtonStyle" />
+
+    <!-- 🎹 SI -->
+    <Button
+        android:id="@+id/btnSi"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/tecla_blanca"
+        android:text="@string/si"
+        android:textSize="26sp"
+        android:fontFamily="sans-serif-medium"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        tools:ignore="ButtonStyle" />
+
+</LinearLayout>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:background="#FFFDF5"
+    android:padding="4dp">
+
+    <!-- 🐐 Cabra -->
+    <ImageButton
+        android:id="@+id/btnCabra"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:backgroundTint="#FFD6D6"
+        android:src="@drawable/cabra"
+        android:scaleType="centerInside"
+        android:adjustViewBounds="true"
+        android:layout_margin="2dp"
+        android:background="@drawable/rounded_button"
+        android:contentDescription="@string/cabra"
+        android:stateListAnimator="@null"/>
+
+    <!-- 🦜 Cotorra -->
+    <ImageButton
+        android:id="@+id/btnCotorra"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:backgroundTint="#FFF6B7"
+        android:src="@drawable/cotorra"
+        android:scaleType="centerInside"
+        android:adjustViewBounds="true"
+        android:layout_margin="2dp"
+        android:background="@drawable/rounded_button"
+        android:contentDescription="@string/cotorra"
+        android:stateListAnimator="@null"/>
+
+    <!-- 🐘 Elefante -->
+    <ImageButton
+        android:id="@+id/btnElefante"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_margin="2dp"
+        android:layout_weight="1"
+        android:adjustViewBounds="true"
+        android:background="@drawable/rounded_button"
+        android:backgroundTint="#D7E3FC"
+        android:contentDescription="@string/elefante"
+        android:scaleType="centerInside"
+        android:src="@drawable/elefante"
+        android:stateListAnimator="@null"
+        tools:ignore="ImageContrastCheck" />
+
+    <!-- 🐱 Gato -->
+    <ImageButton
+        android:id="@+id/btnGato"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_margin="2dp"
+        android:layout_weight="1"
+        android:adjustViewBounds="true"
+        android:background="@drawable/rounded_button"
+        android:backgroundTint="#E1F7D5"
+        android:contentDescription="@string/gato"
+        android:scaleType="centerInside"
+        android:src="@drawable/gato"
+        android:stateListAnimator="@null"
+        tools:ignore="ImageContrastCheck" />
+
+    <!-- 🦁 León -->
+    <ImageButton
+        android:id="@+id/btnLeon"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:backgroundTint="#F9E2AE"
+        android:src="@drawable/leon"
+        android:scaleType="centerInside"
+        android:adjustViewBounds="true"
+        android:layout_margin="2dp"
+        android:background="@drawable/rounded_button"
+        android:contentDescription="@string/le_n"
+        android:stateListAnimator="@null"/>
+
+    <!-- 🦃 Pavo -->
+    <ImageButton
+        android:id="@+id/btnPavo"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:backgroundTint="#FFD9C0"
+        android:src="@drawable/pavo"
+        android:scaleType="centerInside"
+        android:adjustViewBounds="true"
+        android:layout_margin="2dp"
+        android:background="@drawable/rounded_button"
+        android:contentDescription="@string/pavo"
+        android:stateListAnimator="@null"/>
+
+    <!-- 🐶 Perro -->
+    <ImageButton
+        android:id="@+id/btnPerro"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:backgroundTint="#FFEFD5"
+        android:src="@drawable/perro"
+        android:scaleType="centerInside"
+        android:adjustViewBounds="true"
+        android:layout_margin="2dp"
+        android:background="@drawable/rounded_button"
+        android:contentDescription="@string/perro"
+        android:stateListAnimator="@null"/>
+
+</LinearLayout>

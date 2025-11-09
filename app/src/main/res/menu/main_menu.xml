@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_cambiar_piano"
+        android:title="@string/cambiar_tipo_de_piano"
+        android:icon="@android:drawable/ic_menu_manage"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_acerca"
+        android:title="@string/acerca_de"
+        android:icon="@android:drawable/ic_menu_info_details"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_salir"
+        android:title="@string/salir"
+        android:icon="@android:drawable/ic_lock_power_off"
+        app:showAsAction="never" />
+
+</menu>
